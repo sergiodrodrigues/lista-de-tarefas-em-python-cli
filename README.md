@@ -28,7 +28,7 @@ Em alguns sistemas, podes precisar de usar:
 
 Se `tarefas.json` ainda não existir, o programa começa com uma lista vazia e cria o ficheiro quando adicionares a primeira tarefa.
 
-As tarefas são guardadas automaticamente em tarefas.json, na mesma pasta que `tarefas.py`. Não elimines esse ficheiro se quiseres manter a tua lista.
+As tarefas são guardadas automaticamente em `tarefas.json`, na mesma pasta que `tarefas.py`. Não elimines esse ficheiro se quiseres manter a tua lista.
 
 ## ESTRUTURA DO PROJETO
 
